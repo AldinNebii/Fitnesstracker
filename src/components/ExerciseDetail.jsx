@@ -5,11 +5,6 @@ export default function ExerciseDetail({ exercise, onClose }) {
         <button className="detail-close" onClick={onClose}>✕</button>
 
         <div className="detail-content">
-          <img
-            src={exercise.gifUrl}
-            alt={exercise.name}
-            className="detail-gif"
-          />
           <div className="detail-info">
             <h2 className="detail-name">{exercise.name}</h2>
 
